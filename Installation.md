@@ -32,3 +32,6 @@ Or, if you want to achieve all of the above in one swift command, you can do:
 We download from GitHub directly, so:
 
 `$ cd ~ && git clone https://github.com/DalekIRC/Dalek-Services`
+
+
+Once we've done that, move into the `Dalek-Services` directory (`cd Dalek-Services`) and copy the example configuration to `dalek.conf` (`cp example.dalek.conf dalek.conf`)
