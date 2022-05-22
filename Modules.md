@@ -13,6 +13,12 @@ Any module which is located directly inside the `/modules/` directory can be loa
 `loadmodule("example");`
 
 
+During runtime, you can load or unload a module by messaging OperServ:
+
+`/msg OperServ UNLOADMOD NickServ/ns_ajoin`
+
+`/msg OperServ LOADMOD NickServ/ns_ajoin`
+
 # Module coding
 
 Interested in coding a module? Great! Here are a few important tips to help you get started.
