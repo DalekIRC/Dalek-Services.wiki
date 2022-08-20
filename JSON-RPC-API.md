@@ -47,9 +47,22 @@ will return something like:
 
 ## Notes ##
 - Your RPC request **must** contain `"jsonrpc": "2.0"`, otherwise it will not be valid.
-- You **must** specify an ID. This can be random, however the reply will reflect the ID so you can be sure the response is for what you requested.
-- The `method` must be a valid Dalek RPC method as documented below or added by a third-party module.
+- You **must** specify an `id`. This can be random, however the reply will reflect the ID so you can be sure the response is for what you requested.
+- The `method` **must** be a valid Dalek RPC method as documented below or added by a third-party module.
 - The `result` field in the response JSON object will contain the result of your request.
 
-# Built-In RPC method names #
-[To-do]
+# Built-In RPC method names and their parameters #
+## Work in Progress ##
+The list below shows methods currently implemented. Things are still being implemented, so hold tight.
+
+
+| Name | Params | Param Description | Return |
+|------|------------|--------|---------|
+| `module.load` | `module` | The directory and name of the module, e.g; `third/os_raw` (the same as the `loadmodule()` command in `modules.conf`) | `result` on success, `error` on failure. |
+| `module.unload` | `module` | The name of the module, e.g; `os_raw` to unload. |
+| `module.list` | None | None | `result` containing a list of modules and their information. |
+| `chg.host` | `user`, `host` | `user` must be the nick or UID of a valid user on IRC. `host` must be a valid hostmask | `result` on success, `error` on failure. |
+| `chg.ident` | `user`, `ident` | `user` must be the nick or UID of a valid user on IRC. `ident` must be a valid ident | `result` on success, `error` on failure. |
+| `chg.name` | `user`, `name` | `user` must be the nick or UID of a valid user on IRC. `name` must be a valid Real Name/GECOS | `result` on success, `error` on failure. |
+| `md.get` | `user` | `user` must be the nick or UID of a valid user on IRC | `result` containing a list of MD |
+| `operserv.forcelogin` | `user`, `account` | `user` must be the nick or UID of a valid user on IRC. `account` must be a valid WordPress account linked to your IRC. | `result` on success, `error` on failure. |
