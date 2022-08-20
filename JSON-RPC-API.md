@@ -1,10 +1,13 @@
-## JSON-RPC 2.0 ##
+# JSON-RPC 2.0 #
 Dalek IRC Services ships with a JSON-RPC API. This follows the [JSON-RPC 2.0 specification](https://www.jsonrpc.org/specification).
 
 
-## Interfacing ##
-This, at the moment, is only done locally on port 1024.
+# Interfacing #
+This, at the moment, is only done locally on port `1024`, using `POST` method to send JSON requests (like in the below examples).
 
+Calls **must** be made to the `/api` endpoint.
+
+# Examples: #
 ### Example one: Getting information
 An example call to get the MD for user `Valware`:
 
@@ -41,3 +44,12 @@ will return something like:
     "id": "123"
 }
 ```
+
+## Notes ##
+- Your RPC request **must** contain `"jsonrpc": "2.0"`, otherwise it will not be valid.
+- You **must** specify an ID. This can be random, however the reply will reflect the ID so you can be sure the response is for what you requested.
+- The `method` must be a valid Dalek RPC method as documented below or added by a third-party module.
+- The `result` field in the response JSON object will contain the result of your request.
+
+# Built-In RPC method names #
+[To-do]
