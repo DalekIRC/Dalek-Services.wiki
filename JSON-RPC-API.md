@@ -7,7 +7,7 @@ This, at the moment, is only done locally on port `1024`, using `POST` method to
 
 Calls **must** be made to the `/api` endpoint.
 
-# Examples: #
+## Examples: ##
 ### Example one: Getting information
 An example call to get the MD for user `Valware`:
 
