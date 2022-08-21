@@ -26,7 +26,7 @@ which returns something like:
         "tls_cipher": "TLSv1.3-TLS_CHACHA20_POLY1305_SHA256",
         "geoip": "cc=FR|cd=France"
     },
-    "id": "123"
+    "id": 123
 }
 ```
 
@@ -41,7 +41,7 @@ will return something like:
 {
     "jsonrpc": "2.0",
     "result": "User \"Valware\" logged into account \"Valware\" successfully.",
-    "id": "123"
+    "id": 123
 }
 ```
 
@@ -66,3 +66,6 @@ The list below shows methods currently implemented. Things are still being imple
 | `chg.name` | `user`, `name` | `user` must be the nick or UID of a valid user on IRC. `name` must be a valid Real Name/GECOS | `result` on success, `error` on failure. |
 | `md.get` | `user` | `user` must be the nick or UID of a valid user on IRC | `result` containing a list of MD |
 | `operserv.forcelogin` | `user`, `account` | `user` must be the nick or UID of a valid user on IRC. `account` must be a valid WordPress account linked to your IRC. | `result` on success, `error` on failure. |
+
+# Error codes #
+You may receive error codes
