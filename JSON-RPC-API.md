@@ -66,6 +66,9 @@ The list below shows methods currently implemented. Things are still being imple
 | `chg.name` | `user`, `name` | `user` must be the nick or UID of a valid user on IRC. `name` must be a valid Real Name/GECOS | `result` on success, `error` on failure. |
 | `md.get` | `user` | `user` must be the nick or UID of a valid user on IRC | `result` containing a list of MD |
 | `operserv.forcelogin` | `user`, `account` | `user` must be the nick or UID of a valid user on IRC. `account` must be a valid WordPress account linked to your IRC. | `result` on success, `error` on failure. |
-
+| `user.get` | `nick` | `user` must be the nick or UID of a valid user on IRC.` | `result` on success, `error` on failure. |
+| `user.list` | None | None | `result` containing a list of nicks and relative information |
+| `channel.get` | `channel` | `channel` must be a valid channel that exists on IRC. | `result` on success, `error` on failure |
+| `channel.list` | None | None | `result containing a list of channels and relative information. |
 # Error codes #
 You may receive error codes
