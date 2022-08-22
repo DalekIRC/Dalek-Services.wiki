@@ -71,4 +71,19 @@ The list below shows methods currently implemented. Things are still being imple
 | `channel.get` | `channel` | `channel` must be a valid channel that exists on IRC. | `result` on success, `error` on failure |
 | `channel.list` | None | None | `result containing a list of channels and relative information. |
 # Error codes #
-You may receive error codes
+You may receive error codes. This is a documented table of error codes and their meanings.
+
+| Code | Message | Description |
+|------|---------|-------|
+| `-32700` | Parse error | Invalid JSON was received by the server. An error occurred on the server while parsing the JSON text. |
+| `-32600` | Invalid request | The JSON sent is not a valid Request object |
+| `-32601` | Method not found | The method does not exist/is not available |
+| `-32602` | Invalid parameters | The method parameters you specified are invalid |
+| `-32603` | Internal error | There was an error processing your request |
+| `-32000` | Permission denied | You do not have permission to make that request |
+| `-1000` | Not found | Nick or channel was not found |
+| `-1001` | Already exists | Resource already exists by that name (e.g; on nick-change request, a g-line, etc) |
+| `-1002` | Invalid name | Not a valid name, e.g; channel name, nick name. |
+| `-1003` | User not in channel | The specified user/nick is not in the specified channel |
+| `-1004` | Too many entries | There are too many entries in the resource, e.g; ban list |
+| `-1005` | Resource denied | Permission denied for user, unrelated to RPC permissions. |
