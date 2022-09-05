@@ -34,4 +34,35 @@ We download from GitHub directly, so:
 `$ cd ~ && git clone https://github.com/DalekIRC/Dalek-Services`
 
 
-Once we've done that, move into the `Dalek-Services` directory (`cd Dalek-Services`) and copy the example configuration to `dalek.conf` (`cp example.dalek.conf dalek.conf`)
+Next, we move into the `Dalek-Services` directory (`cd Dalek-Services`) and copy the example configuration to `dalek.conf` (`cp example.dalek.conf dalek.conf`).
+
+## Setup
+
+Once you've created and tweaked your configuration file, you can generate an unrealircd-style link block for your unrealircd.conf by using the following in your terminal:
+
+`./dalek genconf`
+
+which will give you something which looks similar to this:
+```
+
+*************** Dalek IRC Services link block for UnrealIRCd *************** 
+Just copy and paste this into your unrealircd.conf:
+##################################################################################
+
+link services.chat.lol
+{
+	incoming {
+		mask *@127.0.0.1;
+	}
+
+	password "SuperSecretPasswordLmao123";
+
+	class servers;
+}
+
+ulines {
+	services.chat.lol;
+}
+
+##################################################################################
+```
