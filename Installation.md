@@ -65,3 +65,26 @@ ulines {
 
 ##################################################################################
 ```
+
+Once you've got a link block set up you can start the services by running:
+
+`./dalek start`
+
+You can stop them in a similar manner:
+
+`./dalek stop`
+
+
+## Modules
+
+Dalek IRC allows loading and unloading code on the go.
+You should put your modules in the `src/modules/third` folder.
+
+You can load and unload modules as well as list which ones you have currently loaded.
+
+```
+./dalek module list                // lists 3rd party modules
+./dalek module list all            // lists all modules loaded 
+./dalek module load third/os_raw   // loads the module from the `third` folder
+./dalek module unload os_raw       // unloads the module, note we don't need to specify "third" here
+```
