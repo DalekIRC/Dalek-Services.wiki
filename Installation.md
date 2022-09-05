@@ -44,7 +44,6 @@ Once you've created and tweaked your configuration file, you can generate an unr
 
 which will give you something which looks similar to this:
 ```
-
 *************** Dalek IRC Services link block for UnrealIRCd *************** 
 Just copy and paste this into your unrealircd.conf:
 ##################################################################################
