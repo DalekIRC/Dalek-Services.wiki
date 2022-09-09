@@ -69,7 +69,7 @@ The list below shows methods currently implemented. Things are still being imple
 | `user.list` | None | None | `result` containing a list of nicks and relative information |
 | `channel.get` | `channel` | `channel` must be a valid channel that exists on IRC. | `result` on success, `error` on failure |
 | `channel.list` | None | None | `result` containing a list of channels and relative information. |
-| `rehash` | `server` | `server` must be the name or UID of a server | `error` containing information about what went wrong, or `result` with "Success" |
+| `rehash` | `server` | `server` must be the name or SID of a server | `error` containing information about what went wrong, or `result` with "Success" |
 # Error codes #
 You may receive error codes. This is a documented table of error codes and their meanings.
 
