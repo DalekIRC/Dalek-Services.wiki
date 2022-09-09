@@ -52,7 +52,6 @@ will return something like:
 - The `result` field in the response JSON object will contain the result of your request.
 
 # Built-In RPC method names and their parameters #
-## Work in Progress ##
 The list below shows methods currently implemented. Things are still being implemented, so hold tight.
 
 
