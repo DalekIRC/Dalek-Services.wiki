@@ -1,5 +1,13 @@
 ## Introduction
 
+### Power-move
+`sudo apt install dialog && ./dalek`
+
+You can go through the configuration setup with our configuration generator! (Option 8)
+![](https://i.ibb.co/RDffKzQ/Screenshot-from-2022-09-17-06-24-04.png)
+
+If you don't want to do that, then you'll have to pay attention to what's next on this wiki page.
+
 In order to get Dalek up and running for the first time, you'll need to make yourself a configuration file.
 You can copy and paste the `conf/dalek.example.conf` to `conf/dalek.conf` or reuse one if you're updating.
 
