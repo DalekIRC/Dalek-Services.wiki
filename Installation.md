@@ -66,6 +66,8 @@ ulines {
 ##################################################################################
 ```
 
+Dalek needs to use a port 1024. This is for the RPC server. If your ports are not open, you should open 1024 available for localhost only.
+
 Once you've got a link block set up you can start the services by running:
 
 `./dalek start`
